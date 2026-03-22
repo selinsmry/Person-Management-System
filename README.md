@@ -1,29 +1,19 @@
-# 👤 Person Management System
+#  Person Management System
 
 A modern full-stack web application for managing person contacts with CRUD operations, built with React, Node.js, PostgreSQL, and Docker.
 
-## 📋 Table of Contents
-- [Features](#features)
-- [Technologies](#technologies)
-- [Project Structure](#project-structure)
-- [Prerequisites](#prerequisites)
-- [Setup & Installation](#setup--installation)
-- [Running the Application](#running-the-application)
-- [API Documentation](#api-documentation)
-- [Usage & Screenshots](#usage--screenshots)
 
 ---
 
-## ✨ Features
+##  Features
 
-- ✅ **Add New Contacts** - Create new person entries with name and email
-- 👁️ **View All Contacts** - Display all stored contacts in a beautiful list format
-- ✏️ **Edit Contacts** - Update existing contact information
-- 🗑️ **Delete Contacts** - Remove contacts with confirmation
-- 🔍 **Email Validation** - Automatic email format validation
-- 📊 **Contact Counter** - See the total number of contacts at a glance
-- 💾 **Persistent Storage** - Data stored in PostgreSQL database
-- 🎨 **Modern UI** - Responsive, beautiful interface with smooth animations
+-  **Add New Contacts** - Create new person entries with name and email
+-  **View All Contacts** - Display all stored contacts in a beautiful list format
+-  **Edit Contacts** - Update existing contact information
+-  **Delete Contacts** - Remove contacts with confirmation
+-  **Email Validation** - Automatic email format validation
+-  **Contact Counter** - See the total number of contacts at a glance
+-  **Persistent Storage** - Data stored in PostgreSQL database
 
 ---
 
@@ -95,7 +85,7 @@ Before you begin, ensure you have the following installed:
 
 ---
 
-## 🚀 Setup & Installation
+##  Setup & Installation
 
 ### Option 1: Using Docker Compose (Recommended)
 
@@ -313,7 +303,7 @@ DELETE /api/people/:id
 
 ---
 
-## 📸 Usage & Screenshots
+##  Usage & Screenshots
 
 ### Form Page
 The main interface displays:
@@ -360,13 +350,6 @@ Below the form, displays:
 3. Confirm deletion
 4. Contact removed and success message (🗑 Deleted) shown
 
-### UI Features
-- 🎨 **Modern Design** - Gradient buttons, smooth animations
-- 📱 **Responsive** - Works on desktop, tablet, and mobile
-- ⚡ **Smooth Interactions** - Button hover effects, input focus states
-- ✔️ **Validation** - Email format validation with error messages
-- 📋 **Color Scheme** - Purple/blue gradients with professional styling
-
 ---
 
 ## 🔧 Environment Variables
@@ -398,19 +381,8 @@ CREATE TABLE IF NOT EXISTS people (
 
 ---
 
-## 🤝 Contributing
 
-Feel free to fork this project and submit pull requests for improvements.
-
----
-
-## 📄 License
-
-This project is open source and available under the MIT License.
-
----
-
-## ❓ Troubleshooting
+##  Troubleshooting
 
 ### Port Already in Use
 ```bash
@@ -434,16 +406,3 @@ docker compose restart db
 - Verify backend is running: http://localhost:5001
 - Check logs: `docker compose logs backend`
 - Ensure database is initialized
-
----
-
-## 📞 Support
-
-For issues or questions, please check the logs:
-```bash
-docker compose logs -f
-```
-
----
-
-**Happy managing! 🎉**
